@@ -7,7 +7,13 @@ public class Main {
        int length = 180;
        int width = 120;
        int surface = length * width;
-       System.out.println("La surface au sol de la voiture est de: "+ surface);
+       int perimetre = (length + width) * 2;
+       int difference = length - width;
+       float  ratio =(float ) width/length;
+        System.out.println("La surface au sol de la voiture est de: "+ surface);
+        System.out.println("Le perimetre  de la voiture est de: "+ perimetre);
+        System.out.println("la difference entre la longueur et la largeur est : "+ difference);
+        System.out.println("le ratio est : "+ ratio);
 
     }
 }
